@@ -2,6 +2,12 @@
 
 React, Vite, and Redux Toolkit marketplace demo for vashistreet. Marketplace state is saved in browser local storage.
 
+## Live website
+
+Once the GitHub Pages deployment workflow completes, visit [Vashistreet](https://prernaingale501-bit.github.io/Vashi-street/).
+
+GitHub Pages deploys automatically from the `main` branch using `.github/workflows/deploy-pages.yml`.
+
 ## Run locally
 
 ```sh
