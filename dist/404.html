@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Loading Vashistreet…</title>
+    <script>
+      const base = '/Vashi-street';
+      const path = location.pathname.startsWith(base) ? location.pathname.slice(base.length) : location.pathname;
+      sessionStorage.setItem('vashistreet-page-path', path + location.search + location.hash);
+      location.replace(base + '/');
+    </script>
+  </head>
+  <body></body>
+</html>
