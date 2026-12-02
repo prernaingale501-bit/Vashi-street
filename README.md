@@ -1,5 +1,11 @@
 # vashistreet storefront
 
+## Hosted website
+
+**[Open Vashistreet on GitHub Pages](https://prernaingale501-bit.github.io/Vashi-street/)**
+
+GitHub Pages deploys from the `main` branch using `.github/workflows/deploy-pages.yml`.
+
 React, Vite, and Redux Toolkit marketplace demo for vashistreet. The current storefront still uses browser local storage for app state; the Supabase migration below is the first backend foundation and does not yet connect the UI to a live database.
 
 ## Supabase foundation
@@ -15,12 +21,6 @@ supabase db push
 ```
 
 The migration intentionally does not let browsers create orders or mark payments complete. Those operations need trusted Edge Functions that validate current prices, inventory, coupon rules, and Razorpay signatures. No project URL, anon key, Razorpay credentials, or Edge Functions are configured in this repository yet. Never put a Supabase service-role key or Razorpay secret in frontend environment variables.
-
-## Live website
-
-Once the GitHub Pages deployment workflow completes, visit [Vashistreet](https://prernaingale501-bit.github.io/Vashi-street/).
-
-GitHub Pages deploys automatically from the `main` branch using `.github/workflows/deploy-pages.yml`.
 
 ## Run locally
 
