@@ -1,10 +1,10 @@
 # vashistreet storefront
 
-## Hosted website
+## Website
 
 **[Open Vashistreet on GitHub Pages](https://prernaingale501-bit.github.io/Vashi-street/)**
 
-GitHub Pages deploys from the `main` branch using `.github/workflows/deploy-pages.yml`.
+To publish the site, enable GitHub Pages in the repository’s **Settings → Pages** and select **GitHub Actions** as the build and deployment source. After that one-time setup, pushes to `main` deploy through `.github/workflows/deploy-pages.yml`.
 
 React, Vite, and Redux Toolkit marketplace demo for vashistreet. The current storefront still uses browser local storage for app state; the Supabase migration below is the first backend foundation and does not yet connect the UI to a live database.
 
